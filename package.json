@@ -4,7 +4,8 @@
   "description": "Nusantara Quest — Game Petualangan RPG Pembelajaran Budaya & Sejarah Indonesia berbasis TypeScript.",
   "scripts": {
     "build": "tsc",
-    "watch": "tsc --watch"
+    "watch": "tsc --watch",
+    "autosync": "powershell -ExecutionPolicy Bypass -File ./auto-sync.ps1"
   },
   "devDependencies": {
     "typescript": "^5.8.0"
