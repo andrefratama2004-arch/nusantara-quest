@@ -1,0 +1,12 @@
+{
+  "name": "nusantara-quest",
+  "version": "1.0.0",
+  "description": "Nusantara Quest — Game Petualangan RPG Pembelajaran Budaya & Sejarah Indonesia berbasis TypeScript.",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  }
+}
